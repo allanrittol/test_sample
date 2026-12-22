@@ -1,0 +1,23 @@
+# Bug Report: Product images are incorrect for problem_user
+
+*Sample bug report written by Allan Kamau Muthiora on a public demo application (saucedemo.com).*
+
+**Environment:** Chrome (latest), saucedemo.com
+**Severity:** Medium  |  **Priority:** Medium
+
+## Steps to reproduce
+1. Go to https://www.saucedemo.com
+2. Log in as `problem_user` (password: `secret_sauce`)
+3. Look at the product images on the inventory page
+
+## Expected result
+Each product shows its own correct image.
+
+## Actual result
+[Describe exactly what you see, e.g. the same image shown for different products.]
+
+## Evidence
+[Attach a screenshot.]
+
+## Notes
+Standard user shows correct images, so this appears specific to this user type.
